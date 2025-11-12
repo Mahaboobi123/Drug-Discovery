@@ -1,0 +1,4 @@
+file,energy,cluster,valid_mol
+input\demo_ligand2.pdbqt,-119.80521684548583,2,True
+input\demo_ligand3.pdbqt,-126.72725771627485,2,True
+input\large_ligand.pdbqt,-111.28433922441118,2,False

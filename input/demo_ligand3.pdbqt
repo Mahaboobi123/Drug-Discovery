@@ -1,0 +1,8 @@
+REMARK  Sample PDBQT file 3
+MODEL        1
+ATOM      1  N   LIG     1      15.000  10.000  13.000  1.00  0.00      N  
+ATOM      2  C   LIG     1      16.000  11.000  14.000  1.00  0.00      C  
+ATOM      3  O   LIG     1      17.000  12.000  15.000  1.00  0.00      O  
+ATOM      4  H   LIG     1      15.500  10.500  13.500  1.00  0.00      H  
+ENDMDL
+END

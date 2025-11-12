@@ -1,0 +1,7 @@
+rdkit
+matplotlib
+seaborn
+jupyter
+# pyslurm
+numpy
+pandas
