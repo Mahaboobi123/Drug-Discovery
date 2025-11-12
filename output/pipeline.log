@@ -70,3 +70,11 @@
 2025-11-11 20:41:17,617 INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2025-11-11 20:41:17,629 INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2025-11-11 20:41:21,041 INFO:Pipeline completed in 11.55 seconds.
+2025-11-12 19:43:39,835 WARNING:CuPy not installed. Skipping GPU acceleration demo.
+2025-11-12 19:43:39,836 INFO:SLURM job script created at output\slurm_job.sh.
+2025-11-12 19:43:39,940 INFO:Loaded 3 molecules from input
+2025-11-12 19:43:39,940 INFO:Optimized 3 molecules.
+2025-11-12 19:43:39,946 INFO:Clustering complete. 3 molecules assigned to clusters.
+2025-11-12 19:43:47,150 INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-11-12 19:43:47,189 INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-11-12 19:43:49,643 INFO:Pipeline completed in 9.79 seconds.
